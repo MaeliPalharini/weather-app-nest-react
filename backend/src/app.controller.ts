@@ -1,0 +1,16 @@
+import { Controller, Get, Query } from '@nestjs/common';
+import {WeatherService} from "./app.service";
+
+@Controller('weather')
+export class WeatherController {
+    constructor(private readonly weatherService: WeatherService) {}
+
+    @Get()
+    async getWeather(@Query('city') city: string) {
+        if (!city) {
+            return { erro: 'Parâmetro "city" é obrigatório.' };
+        }
+        return this.weatherService.getWeather(city);
+    }
+}
+
