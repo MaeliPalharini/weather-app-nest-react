@@ -16,7 +16,7 @@ Um aplicativo simples de clima construído com **TypeScript, Node/NestJS e React
 ## 📂 Estrutura do Projeto
     weather-app/
     │
-    ├── backend/ # Projeto NestJS
+    ├── backend/ 
     │ ├── src/
     │ │ ├── modules/
     │ │ │ └── weather/
@@ -26,11 +26,11 @@ Um aplicativo simples de clima construído com **TypeScript, Node/NestJS e React
     │ │ └── main.ts
     │ └── package.json
     │
-    ├── frontend/ # Projeto React
+    ├── frontend/ 
     │ ├── src/
-    │ │ ├── components/ # Ex: WeatherCard.tsx
-    │ │ ├── pages/ # Ex: Home.tsx
-    │ │ ├── services/ # API calls para o backend
+    │ │ ├── components/
+    │ │ ├── pages/
+    │ │ ├── services/ 
     │ │ └── App.tsx
     │ └── package.json
     │
